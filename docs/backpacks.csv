@@ -1,0 +1,26 @@
+﻿name,effect,job,rarity,price,source
+给予之袋,增加6格背包槽位。; 所有职业的物品将在商店出售。; 进入商店时：花费全部来生成一个随机物品。; 背包内职业物品激活时：获得0.1点最大耐力。,冒险家,特别,16金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+财富之盒,增加4背包槽位。; 进入商店时：如果有2个神级/特别物品在盒子里产生一个宝石碎片。,通用,史诗,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+旅行包,增加6格背包槽位。; 当生命值低于50%时：进入狂战士之怒，持续5s（单次触发）。; 狂战士之怒期间：包内物品触发快35%。你受到的伤害减少25%。,狂战士,特别,16金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+腰包,增加2格背包槽位。; 包内的物品触发快10%。,通用,罕见,3金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+火坑,增加9格背包槽位。; 进入商店时：花费1枚金币生成一团火焰。; 战斗开始时：火坑里每有一个火物品，获得5点最大生命值。,火焰魔导士,特别,20金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+旅行袋,增加6格背包槽位。; 战斗开始时：旅行袋内每有一个通用物品，获得8点护盾。,通用,史诗,7金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+皮包,增加4格背包槽位,通用,普通,4金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+献祭之碗,增加4格背包槽位。; 战斗开始时：获得1层充能。 进入商店时：献祭碗内所有物品。生成一团火焰，还会根据献祭物品的总价值生成其他物品。,火焰魔导士,特别,8金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+魔药腰带,增加4格背包槽位。; 当背包内第一瓶魔药被消耗：获得一个随机增益效果。; 当背包内4瓶魔药被消耗时：净化10层减益效果。,通用,传说,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+守护钱包,战斗开始：获得15护盾。,通用,神级,2金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+耐力拼图背包,增加4格背包槽位。; 背包内物品的效果持续施加增加30%。,魔法师,神级,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+爱的拼图背包,增加4格背包槽位。; 背包内物品的生命恢复效果加强20%。; 战斗开始时：获得7点最大生命值。,魔法师,普通,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+改良的拼图背包,增加4格背包槽位。; 背包内物品有20%的几率复制获得的增益效果。,魔法师,罕见,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+能量拼图背包,增加4格背包槽位。; 背包内物品消耗增益效果时：重新获得25%消耗掉的增益效果。,魔法师,传说,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+毁坏的拼图背包,增加4格背包槽位。; 背包内物品有25%的几率复制施加的减益效果。,魔法师,史诗,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+拼图背包,增加6格背包槽位。; 背包内物品触发速度慢20%。5s后：包内物品触发速度加快55%。; 购买背包时：商店有75%的几率再刷新一个拼图背包。,魔法师,特别,16金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+露营背包,增加6格背包槽位。; 包内物品获得12%暴击几率加成，每有一点幸运，包内物品还会获得3%暴击加成。,游侠,特别,16金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+遗物箱,增加4背包槽位。; 每2.8s：箱内武器造成的伤害+5%，且耐力消耗减少5%。,收割者,特别,12金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+惊喜袋,游戏开始时：变成一个随机背包（或袋子），获得随机起始物品。,通用,特别,10金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+魔法学院袋,增加6格背包槽位。; 战斗开始时：获得5点魔法。; 背包内物品有30%的几率复制获得的魔法。; 还有50%的几率保护魔法不被移除。,魔法师,特别,16金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+针线包,增加6格背包槽位。; 购买细绳时：商店有70%几率刷新一个新细绳。; 背包内的打造物品触发快15%，还有15%的几率复制获得的增益效果。,冒险家,特别,16金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+耐力包,增加3格背包槽位。; 最大耐力值增加1点。,通用,史诗,5金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+储物棺材,增加8格背包槽位。; 棺材内物品激活时：将有25%几率施加一层中毒。,收割者,特别,20金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+工具袋,增加8格背包槽位。; 袋内武器造成的伤害+30%，但攻击速度变慢30%。; 5s后：进入狂战士之怒状态5.5s。; 狂战士之怒期间：+35%吸血。,狂战士,特别,18金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+藤条编织篮,增加9背包槽位。; 你的恢复效果增强10%（篮子内每有一个自然物品，获得5%增强）。; 在第1和第10回合，商店打折几率增加20%。,游侠,特别,20金币,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md

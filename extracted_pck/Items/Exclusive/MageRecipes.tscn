@@ -1,0 +1,84 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Items/Exclusive/DeathLotus.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Items/Exclusive/NullBlade.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Items/Exclusive/IceFlower.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Items/Exclusive/CupcakeStaff.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Items/Exclusive/LightFlower.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Items/Exclusive/RainbowGoobertMage.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Items/Exclusive/CupcakeGoobert.tscn" type="PackedScene" id=7]
+[ext_resource path="res://Items/Exclusive/MagicMirror.tscn" type="PackedScene" id=8]
+
+[sub_resource type="PhysicsMaterial" id=1]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[sub_resource type="PhysicsMaterial" id=2]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[sub_resource type="PhysicsMaterial" id=3]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[sub_resource type="PhysicsMaterial" id=4]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[sub_resource type="PhysicsMaterial" id=5]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[sub_resource type="PhysicsMaterial" id=6]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[sub_resource type="PhysicsMaterial" id=7]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[sub_resource type="PhysicsMaterial" id=8]
+resource_local_to_scene = true
+friction = 0.73
+bounce = 0.7
+
+[node name="Mage" type="Node2D"]
+
+[node name="Cupcake Goobert" parent="." instance=ExtResource( 7 )]
+position = Vector2( 982, 262 )
+physics_material_override = SubResource( 1 )
+
+[node name="Cupcake Staff" parent="." instance=ExtResource( 4 )]
+position = Vector2( 1175, 811 )
+physics_material_override = SubResource( 2 )
+
+[node name="Death Lotus" parent="." instance=ExtResource( 1 )]
+position = Vector2( 1522, 688 )
+physics_material_override = SubResource( 3 )
+
+[node name="Magic Mirror" parent="." instance=ExtResource( 8 )]
+position = Vector2( 1485, 860 )
+physics_material_override = SubResource( 4 )
+
+[node name="Null Blade" parent="." instance=ExtResource( 2 )]
+position = Vector2( 1267, 728 )
+physics_material_override = SubResource( 5 )
+
+[node name="Rainbow Goobert Mage" parent="." instance=ExtResource( 6 )]
+position = Vector2( 981, 425 )
+physics_material_override = SubResource( 6 )
+
+[node name="Ice Flower" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1378, 755 )
+physics_material_override = SubResource( 7 )
+
+[node name="Light Flower" parent="." instance=ExtResource( 5 )]
+position = Vector2( 1663, 766 )
+physics_material_override = SubResource( 8 )

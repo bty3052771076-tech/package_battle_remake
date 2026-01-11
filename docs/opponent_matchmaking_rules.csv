@@ -1,0 +1,7 @@
+mode,rule_text,source_file
+ranked,玩家会与相同段位的玩家互相匹配战斗,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+ranked,大师及以上段位共用匹配池,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+casual,单独使用休闲游戏匹配池进行匹配,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+custom,可以自定义规则也可以创建房间，游戏不会上传至服务器和匹配池子,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+custom,自定义规则可以设置每回合获得金币数，打折概率，交易概率，物品概率及上限，背包是否永久放置，生命值倍数以及所使用的匹配池,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+custom,如果玩家没有可用的匹配对象，会使用玩家的“黑暗倒影”复制,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md

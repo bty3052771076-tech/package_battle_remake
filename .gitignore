@@ -1,0 +1,22 @@
+﻿# Godot / build cache
+.godot/
+.import/
+.mono/
+.cxx/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+.vscode/
+.idea/
+
+# Exported builds
+export/
+
+# C# build artifacts (if any)
+/bin/
+/obj/

@@ -1,0 +1,1250 @@
+[
+  {
+    "product": "乌鸦",
+    "ingredients": [
+      "歪脖鸟",
+      "恶魔烧瓶"
+    ],
+    "line_text": "Jynxtorquilla.png 歪脖鸟 + DemonicFlask.png 恶魔烧瓶",
+    "note": "价格13（6 + 7）",
+    "source_page": "乌鸦"
+  },
+  {
+    "product": "霜冻之剑",
+    "ingredients": [
+      "饥饿之刃",
+      "雪球"
+    ],
+    "line_text": "HungryBlade.png 饥饿之刃 + Snowball.png 雪球",
+    "note": "价格11 (7+4)",
+    "source_page": "冰剑"
+  },
+  {
+    "product": "冰霜护甲",
+    "ingredients": [
+      "皮制护甲",
+      "雪球"
+    ],
+    "line_text": "LeatherArmor.png 皮制护甲 + Snowball.png 雪球",
+    "note": "价格11 (7+4)",
+    "source_page": "冰霜护甲"
+  },
+  {
+    "product": "冰霜盾牌",
+    "ingredients": [
+      "木盾",
+      "雪球"
+    ],
+    "line_text": "WoodenBuckler.png 木盾 + Snowball.png 雪球",
+    "note": "价格8 (4+4)",
+    "source_page": "冰霜盾牌"
+  },
+  {
+    "product": "攻击之爪",
+    "ingredients": [
+      "迅捷手套",
+      "海象尖牙"
+    ],
+    "line_text": "GlovesofHaste.png 迅捷手套 + WalrusTusk.png 海象尖牙",
+    "note": "价格8 (4+4)",
+    "source_page": "刺手"
+  },
+  {
+    "product": "尖刺盾牌",
+    "ingredients": [
+      "木盾",
+      "海象尖牙"
+    ],
+    "line_text": "WoodenBuckler.png 木盾 + WalrusTusk.png 海象尖牙",
+    "note": "价格8 (4+4)",
+    "source_page": "刺盾"
+  },
+  {
+    "product": "剑剪刀",
+    "ingredients": [
+      "细绳",
+      "光剑",
+      "酷炫西洋剑"
+    ],
+    "line_text": "Twine.png 细绳 + Lightsaber.png 光剑 + FancyFencingRapier.png 酷炫西洋剑",
+    "note": "价格24(2+10+12)",
+    "source_page": "剑剪刀"
+  },
+  {
+    "product": "剧毒匕首",
+    "ingredients": [
+      "匕首",
+      "瘟疫烧瓶"
+    ],
+    "line_text": "Dagger.png 匕首 + PestilenceFlask.png 瘟疫烧瓶",
+    "note": "价格11 (4+7)",
+    "source_page": "剧毒匕首"
+  },
+  {
+    "product": "剧毒蛙",
+    "ingredients": [
+      "蟾蜍",
+      "致幻蘑菇"
+    ],
+    "line_text": "Toad.png 蟾蜍 + FlyAgaric.png 致幻蘑菇",
+    "note": "价格9（6 + 3）",
+    "source_page": "剧毒蛙"
+  },
+  {
+    "product": "剧毒黏黏",
+    "ingredients": [
+      "黏黏",
+      "致幻蘑菇"
+    ],
+    "line_text": "Goobert.png 黏黏 + FlyAgaric.png 致幻蘑菇 + FlyAgaric.png 致幻蘑菇",
+    "note": "价格12 (6+3+3)",
+    "source_page": "剧毒黏黏"
+  },
+  {
+    "product": "勇者之剑",
+    "ingredients": [
+      "木剑",
+      "磨刀石"
+    ],
+    "line_text": "WoodenSword.png 木剑 + Whetstone.png 磨刀石",
+    "note": "价格7 (3+4)",
+    "source_page": "勇者之剑"
+  },
+  {
+    "product": "匕首回旋镖",
+    "ingredients": [
+      "回旋镖",
+      "匕首"
+    ],
+    "line_text": "Boomerang.png 回旋镖 + Dagger.png 匕首",
+    "note": "价格12(8+4)",
+    "source_page": "匕首回旋镖"
+  },
+  {
+    "product": "十字剑",
+    "ingredients": [
+      "英雄长剑",
+      "猎鹰战刃"
+    ],
+    "line_text": "HeroLongsword.png 英雄长剑 + FalconBlade.png 猎鹰战刃",
+    "note": "价格30 (15+15)",
+    "source_page": "十字剑"
+  },
+  {
+    "product": "双刃斧",
+    "ingredients": [
+      "战斧"
+    ],
+    "line_text": "Axe.png 战斧 + Axe.png 战斧",
+    "note": "价格12 (6+6)",
+    "source_page": "双刃斧"
+  },
+  {
+    "product": "吞噬圆球",
+    "ingredients": [
+      "魔法卷轴：黑暗爆发",
+      "魔法卷轴：冰墙"
+    ],
+    "line_text": "DarkScroll.png 魔法卷轴：黑暗爆发 + IceScroll.png 魔法卷轴：冰墙",
+    "note": "价格10 (5+5)",
+    "source_page": "吞噬圆球"
+  },
+  {
+    "product": "吸血匕首",
+    "ingredients": [
+      "匕首",
+      "血色护符"
+    ],
+    "line_text": "Dagger.png 匕首 + BloodAmulet.png 血色护符",
+    "note": "价格12 (4+8)",
+    "source_page": "吸血匕首"
+  },
+  {
+    "product": "回旋镖",
+    "ingredients": [
+      "细绳",
+      "木剑",
+      "香蕉"
+    ],
+    "line_text": "Twine.png 细绳 + WoodenSword.png 木剑 + Banana.png 香蕉",
+    "note": "价格8 (2+3+3)",
+    "source_page": "回旋镖"
+  },
+  {
+    "product": "国王王冠",
+    "ingredients": [
+      "辉耀王冠",
+      "宝石盒"
+    ],
+    "line_text": "GlowingCrown.png 辉耀王冠 + BoxofRiches.png 宝石盒",
+    "note": "价格17 (12+5)",
+    "source_page": "国王王冠"
+  },
+  {
+    "product": "国王黏黏",
+    "ingredients": [
+      "黏黏",
+      "国王王冠"
+    ],
+    "line_text": "Goobert.png 黏黏 + KingCrown.png 国王王冠",
+    "note": "价格23 (6+17)",
+    "source_page": "国王黏黏"
+  },
+  {
+    "product": "神圣长矛",
+    "ingredients": [
+      "长矛",
+      "辉耀王冠"
+    ],
+    "line_text": "Spear.png 长矛 + GlowingCrown.png 辉耀王冠",
+    "note": "价格18(6+12)",
+    "source_page": "圣矛"
+  },
+  {
+    "product": "大师雪人",
+    "ingredients": [
+      "萝卜",
+      "雪球",
+      "一坨煤炭"
+    ],
+    "line_text": "Carrot.png 萝卜 + Snowball.png 雪球 + LumpofCoal.png 一坨煤炭",
+    "note": "价格9(3+4+2)",
+    "source_page": "大师雪人"
+  },
+  {
+    "product": "大得离谱的荆棘剑",
+    "ingredients": [
+      "细绳",
+      "笨重巨剑",
+      "血棘"
+    ],
+    "line_text": "Twine.png 细绳 + Greatsword.png 笨重巨剑 + Bloodthorne.png 血棘",
+    "note": "价格31(2+14+15)",
+    "source_page": "大得离谱的荆棘剑"
+  },
+  {
+    "product": "天命弓",
+    "ingredients": [
+      "弓箭",
+      "幸运四叶草"
+    ],
+    "line_text": "BowandArrow.png 弓箭 + LuckyClover.png 幸运四叶草 + LuckyClover.png 幸运四叶草",
+    "note": "价格11 (7+2+2)",
+    "source_page": "天命弓"
+  },
+  {
+    "product": "奶酪黏黏",
+    "ingredients": [
+      "黏黏",
+      "奶酪"
+    ],
+    "line_text": "Goobert.png 黏黏 + Cheese.png 奶酪",
+    "note": "价格14 (6+8)",
+    "source_page": "奶酪黏黏"
+  },
+  {
+    "product": "小蜗",
+    "ingredients": [
+      "闪光蜗牛壳",
+      "生命魔药"
+    ],
+    "line_text": "ShinyShell.png 闪光蜗牛壳 + HealthPotion.png 生命魔药",
+    "note": "价格6 (2+4)",
+    "source_page": "小蜗"
+  },
+  {
+    "product": "小鸟法杖",
+    "ingredients": [
+      "细绳",
+      "法杖",
+      "歪脖鸟"
+    ],
+    "line_text": "Twine.png 细绳 + MagicStaff.png 法杖 + Jynxtorquilla.png 歪脖鸟",
+    "note": "价格18(2+10+6)",
+    "source_page": "小鸟法杖"
+  },
+  {
+    "product": "尖刺墙",
+    "ingredients": [
+      "尖刺盾牌",
+      "尖刺项圈"
+    ],
+    "line_text": "SpikedShield.png 尖刺盾牌 + SpikedCollar.png 尖刺项圈",
+    "note": "价格14（8 + 6）",
+    "source_page": "尖刺墙"
+  },
+  {
+    "product": "尖刺法杖",
+    "ingredients": [
+      "法杖",
+      "尖刺项圈"
+    ],
+    "line_text": "MagicStaff.png 法杖 + SpikedCollar.png 尖刺项圈",
+    "note": "价格16 (10+6)",
+    "source_page": "尖刺法杖"
+  },
+  {
+    "product": "尖牙短弓",
+    "ingredients": [
+      "短弓",
+      "海象尖牙"
+    ],
+    "line_text": "Shortbow.png 短弓 + WalrusTusk.png 海象尖牙",
+    "note": "价格8 (4+4)",
+    "source_page": "尖牙短弓"
+  },
+  {
+    "product": "工作服",
+    "ingredients": [
+      "细绳",
+      "皮制护甲",
+      "会员卡"
+    ],
+    "line_text": "Twine.png 细绳 + LeatherArmor.png 皮制护甲 + CustomerCard.png 会员卡",
+    "note": "价格13(2+7+4)",
+    "source_page": "工作服"
+  },
+  {
+    "product": "强力吸血魔药",
+    "ingredients": [
+      "吸血魔药",
+      "大煮锅"
+    ],
+    "line_text": "VampiricPotion.png 吸血魔药 + Cauldron.png 大煮锅",
+    "note": "价格18 (8+10)",
+    "source_page": "强力吸血魔药"
+  },
+  {
+    "product": "强力恶魔烧瓶",
+    "ingredients": [
+      "恶魔烧瓶",
+      "腐败水晶"
+    ],
+    "line_text": "DemonicFlask.png 恶魔烧瓶 + CorruptedCrystal.png 腐败水晶",
+    "note": "价格14 (7+7)",
+    "source_page": "强力恶魔烧瓶"
+  },
+  {
+    "product": "强力恶魔烧瓶",
+    "ingredients": [
+      "恶魔烧瓶",
+      "大煮锅"
+    ],
+    "line_text": "DemonicFlask.png 恶魔烧瓶 + Cauldron.png 大煮锅",
+    "note": "价格17 (7+10)",
+    "source_page": "强力恶魔烧瓶"
+  },
+  {
+    "product": "强力英勇魔药",
+    "ingredients": [
+      "英勇魔药",
+      "香蕉"
+    ],
+    "line_text": "HeroicPotion.png 英勇魔药 + Banana.png 香蕉",
+    "note": "价格9 (6+3)",
+    "source_page": "强力英勇魔药"
+  },
+  {
+    "product": "强力英勇魔药",
+    "ingredients": [
+      "英勇魔药",
+      "大煮锅"
+    ],
+    "line_text": "HeroicPotion.png 英勇魔药 + Cauldron.png 大煮锅",
+    "note": "价格9 (6+3)",
+    "source_page": "强力英勇魔药"
+  },
+  {
+    "product": "彩虹剑",
+    "ingredients": [
+      "木剑",
+      "彩虹球"
+    ],
+    "line_text": "WoodenSword.png 木剑 + PrismaticOrb.png 彩虹球",
+    "note": "价格17 (3+14)",
+    "source_page": "彩虹剑"
+  },
+  {
+    "product": "彩虹巨大西兰花黏黏",
+    "ingredients": [
+      "西兰花黏黏",
+      "光之黏黏",
+      "钢之黏黏",
+      "血之黏黏"
+    ],
+    "line_text": "BroccoliGoobert.png 西兰花黏黏 + LightGoobert.png 光之黏黏 + SteelGoobert.png 钢之黏黏 + BloodGoobert.png 血之黏黏",
+    "note": "价格53 (10+16+13+14)",
+    "source_page": "彩虹巨大西兰花黏黏"
+  },
+  {
+    "product": "彩虹杀戮者黏黏",
+    "ingredients": [
+      "奶酪黏黏",
+      "光之黏黏",
+      "钢之黏黏",
+      "血之黏黏"
+    ],
+    "line_text": "CheeseGoobert.png 奶酪黏黏 + LightGoobert.png 光之黏黏 + SteelGoobert.png 钢之黏黏 + BloodGoobert.png 血之黏黏",
+    "note": "价格57 (14+16+13+14)",
+    "source_page": "彩虹杀戮者黏黏"
+  },
+  {
+    "product": "彩虹终极圆圆浓稠黏黏",
+    "ingredients": [
+      "辣椒黏黏",
+      "光之黏黏",
+      "钢之黏黏",
+      "血之黏黏"
+    ],
+    "line_text": "ChiliGoobert.png 辣椒黏黏 + LightGoobert.png 光之黏黏 + SteelGoobert.png 钢之黏黏 + BloodGoobert.png 血之黏黏",
+    "note": "价格54 (11+16+13+14)",
+    "source_page": "彩虹终极圆圆浓稠黏黏"
+  },
+  {
+    "product": "彩虹超级至尊黏黏",
+    "ingredients": [
+      "剧毒黏黏",
+      "光之黏黏",
+      "钢之黏黏",
+      "血之黏黏"
+    ],
+    "line_text": "PoisonGoobert.png 剧毒黏黏 + LightGoobert.png 光之黏黏 + SteelGoobert.png 钢之黏黏 + BloodGoobert.png 血之黏黏",
+    "note": "价格55 (12+16+13+14)",
+    "source_page": "彩虹超级至尊黏黏"
+  },
+  {
+    "product": "彩虹魔棒",
+    "ingredients": [
+      "平衡魔棒",
+      "彩虹球"
+    ],
+    "line_text": "WandofEquilibrium.png 平衡魔棒 + PrismaticOrb.png 彩虹球",
+    "note": "价格18（4 + 14）",
+    "source_page": "彩虹魔棒"
+  },
+  {
+    "product": "彩虹鲜艳糖果黏黏",
+    "ingredients": [
+      "魔法杯糕黏黏",
+      "光之黏黏",
+      "钢之黏黏",
+      "血之黏黏"
+    ],
+    "line_text": "CupcakeGoobert.png 魔法杯糕黏黏 + LightGoobert.png 光之黏黏 + SteelGoobert.png 钢之黏黏 + BloodGoobert.png 血之黏黏",
+    "note": "价格56 (13+16+13+14)",
+    "source_page": "彩虹鲜艳糖果黏黏"
+  },
+  {
+    "product": "极乐小鸟",
+    "ingredients": [
+      "歪脖鸟",
+      "彩虹球"
+    ],
+    "line_text": "Jynxtorquilla.png 歪脖鸟 + PrismaticOrb.png 彩虹球",
+    "note": "价格20(6+14)",
+    "source_page": "彩虹鸟"
+  },
+  {
+    "product": "急速小蜗",
+    "ingredients": [
+      "小蜗",
+      "火焰"
+    ],
+    "line_text": "Shelly.png 小蜗 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格8（6 + 1 + 1）",
+    "source_page": "急速小蜗"
+  },
+  {
+    "product": "护甲全能狼崽",
+    "ingredients": [
+      "全能狼崽",
+      "锻造锤"
+    ],
+    "line_text": "PowerPuppy.png 全能狼崽 + ForgingHammer.png 锻造锤",
+    "note": "价格10 (7+3)",
+    "source_page": "护甲全能狼崽"
+  },
+  {
+    "product": "护甲全能狼崽",
+    "ingredients": [
+      "全能狼崽",
+      "工具袋"
+    ],
+    "line_text": "PowerPuppy.png 全能狼崽 + UtilityPouch.png 工具袋",
+    "note": "价格25 (7+18)",
+    "source_page": "护甲全能狼崽"
+  },
+  {
+    "product": "牧羊人的曲柄杖",
+    "ingredients": [
+      "扫把",
+      "磨刀石"
+    ],
+    "line_text": "Broom.png 扫把 + Whetstone.png 磨刀石",
+    "note": "价格8 (4+4)",
+    "source_page": "拐棍"
+  },
+  {
+    "product": "旅行袋",
+    "ingredients": [
+      "皮制护甲",
+      "黏黏"
+    ],
+    "line_text": "LeatherArmor.png 皮制护甲 + Goobert.png 黏黏",
+    "note": "价格13（7+6）",
+    "source_page": "旅行袋"
+  },
+  {
+    "product": "日耀护甲",
+    "ingredients": [
+      "神圣护甲",
+      "火焰"
+    ],
+    "line_text": "HolyArmor.png 神圣护甲 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格14 (12+1+1)",
+    "source_page": "日曜护甲"
+  },
+  {
+    "product": "日耀盾牌",
+    "ingredients": [
+      "勇气盾牌",
+      "火焰"
+    ],
+    "line_text": "ShieldofValor.png 勇气盾牌 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格14(12+1+1)",
+    "source_page": "日耀盾牌"
+  },
+  {
+    "product": "暴击法杖",
+    "ingredients": [
+      "法杖",
+      "橡子颈圈"
+    ],
+    "line_text": "MagicStaff.png 法杖 + AcornCollar.png 橡子颈圈",
+    "note": "价格18 (10+8)",
+    "source_page": "暴击法杖"
+  },
+  {
+    "product": "月光护甲",
+    "ingredients": [
+      "神圣护甲",
+      "魔法球"
+    ],
+    "line_text": "HolyArmor.png 神圣护甲 + ManaOrb.png 魔法球",
+    "note": "价格18 (12+6)",
+    "source_page": "月光护甲"
+  },
+  {
+    "product": "月光盾",
+    "ingredients": [
+      "勇气盾牌",
+      "魔法球"
+    ],
+    "line_text": "ShieldofValor.png 勇气盾牌 + ManaOrb.png 魔法球",
+    "note": "价格18 (12+6)",
+    "source_page": "月光盾牌"
+  },
+  {
+    "product": "松鼠射手",
+    "ingredients": [
+      "松鼠",
+      "短弓"
+    ],
+    "line_text": "Squirrel.png 松鼠 + Shortbow.png 短弓",
+    "note": "价格9 (5+4)",
+    "source_page": "松鼠射手"
+  },
+  {
+    "product": "死亡莲花",
+    "ingredients": [
+      "黑暗莲花",
+      "蓝莓"
+    ],
+    "line_text": "DarkestLotus.png 黑暗莲花 + Blueberries.png 蓝莓 + Blueberries.png 蓝莓",
+    "note": "价格10 (6+2+2)",
+    "source_page": "死亡莲花"
+  },
+  {
+    "product": "死亡莲花",
+    "ingredients": [
+      "魔法卷轴：重生",
+      "魔法卷轴：黑暗爆发"
+    ],
+    "line_text": "NatureScroll.png 魔法卷轴：重生 + DarkScroll.png 魔法卷轴：黑暗爆发",
+    "note": "价格10 (5+5)",
+    "source_page": "死亡莲花"
+  },
+  {
+    "product": "剧毒矛",
+    "ingredients": [
+      "长矛",
+      "瘟疫烧瓶"
+    ],
+    "line_text": "Spear.png 长矛 + PestilenceFlask.png 瘟疫烧瓶",
+    "note": "价格13 (6+7)",
+    "source_page": "毒矛"
+  },
+  {
+    "product": "沙包先生",
+    "ingredients": [
+      "一袋石头",
+      "一口袋沙子"
+    ],
+    "line_text": "BagofStones.png 一袋石头 + PocketSand.png 一口袋沙子",
+    "note": "价格5（3 + 2）",
+    "source_page": "沙包先生"
+  },
+  {
+    "product": "浆果提灯",
+    "ingredients": [
+      "魔法卷轴：重生",
+      "魔法卷轴：净化祝福"
+    ],
+    "line_text": "NatureScroll.png 魔法卷轴：重生 + LightScroll.png 魔法卷轴：净化祝福",
+    "note": "价格10 (5+5)",
+    "source_page": "浆果提灯"
+  },
+  {
+    "product": "火把",
+    "ingredients": [
+      "木剑",
+      "一坨煤炭"
+    ],
+    "line_text": "WoodenSword.png 木剑 + LumpofCoal.png 一坨煤炭",
+    "note": "价格5 (3+2)",
+    "source_page": "火把"
+  },
+  {
+    "product": "火焰剑",
+    "ingredients": [
+      "火焰短剑",
+      "磨刀石"
+    ],
+    "line_text": "BurningSword.png 火焰短剑 + Whetstone.png 磨刀石 + Whetstone.png 磨刀石",
+    "note": "价格17 (9+4+4)",
+    "source_page": "火焰剑"
+  },
+  {
+    "product": "火焰剑",
+    "ingredients": [
+      "英雄长剑",
+      "火焰"
+    ],
+    "line_text": "HeroLongsword.png 英雄长剑 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格17 (15+1+1)",
+    "source_page": "火焰剑"
+  },
+  {
+    "product": "炽热匕首",
+    "ingredients": [
+      "匕首",
+      "火焰"
+    ],
+    "line_text": "Dagger.png 匕首 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格6 (4+1+1)",
+    "source_page": "火焰匕首"
+  },
+  {
+    "product": "炽热巨剑",
+    "ingredients": [
+      "笨重巨剑",
+      "火焰"
+    ],
+    "line_text": "Greatsword.png 笨重巨剑 + Flame.png 火焰 + Flame.png 火焰 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格18（14 + 1 + 1 + 1 + 1）",
+    "source_page": "火焰巨剑"
+  },
+  {
+    "product": "火焰短剑",
+    "ingredients": [
+      "勇者之剑",
+      "火焰"
+    ],
+    "line_text": "HeroSword.png 勇者之剑 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格9 (7+1+1)",
+    "source_page": "火焰短剑"
+  },
+  {
+    "product": "炽热长矛",
+    "ingredients": [
+      "长矛",
+      "火焰"
+    ],
+    "line_text": "Spear.png 长矛 + Flame.png 火焰 + Flame.png 火焰",
+    "note": "价格8 (6+1+1)",
+    "source_page": "火焰长矛"
+  },
+  {
+    "product": "炼金护符",
+    "ingredients": [
+      "未知护符"
+    ],
+    "line_text": "UnidentifiedAmulet.png 未知护符",
+    "note": "价格6 (6)",
+    "source_page": "炼金护符"
+  },
+  {
+    "product": "烈火之杖",
+    "ingredients": [
+      "法杖",
+      "龙铭珠"
+    ],
+    "line_text": "MagicStaff.png 法杖 + DraconicOrb.png 龙铭珠",
+    "note": "价格18 (10+8)",
+    "source_page": "烈火之杖"
+  },
+  {
+    "product": "燃烧煤炭",
+    "ingredients": [
+      "一坨煤炭",
+      "火"
+    ],
+    "line_text": "LumpofCoal.png 一坨煤炭 + 火物品",
+    "note": "价格2",
+    "source_page": "燃烧煤炭"
+  },
+  {
+    "product": "猎鹰战刃",
+    "ingredients": [
+      "勇者之剑",
+      "迅捷手套"
+    ],
+    "line_text": "HeroSword.png 勇者之剑 + GlovesofHaste.png 迅捷手套 + GlovesofHaste.png 迅捷手套",
+    "note": "价格15 (7+4+4)",
+    "source_page": "猎鹰战刃"
+  },
+  {
+    "product": "生命护符",
+    "ingredients": [
+      "未知护符"
+    ],
+    "line_text": "UnidentifiedAmulet.png 未知护符",
+    "note": "价格6 (6)",
+    "source_page": "生命护符"
+  },
+  {
+    "product": "白色百合花项圈",
+    "ingredients": [
+      "橡子颈圈",
+      "神圣护甲"
+    ],
+    "line_text": "AcornCollar.png 橡子颈圈 + HolyArmor.png 神圣护甲",
+    "note": "价格20（8 + 12）",
+    "source_page": "白色百合花项圈"
+  },
+  {
+    "product": "白色百合花项圈",
+    "ingredients": [
+      "蓝色鼠尾草花项圈",
+      "神圣护甲"
+    ],
+    "line_text": "BlueSageCollar.png 蓝色鼠尾草花项圈 + HolyArmor.png 神圣护甲",
+    "note": "价格20（8 + 12）",
+    "source_page": "白色百合花项圈"
+  },
+  {
+    "product": "白色百合花项圈",
+    "ingredients": [
+      "红色兰花项圈",
+      "神圣护甲"
+    ],
+    "line_text": "RedOrchidCollar.png 红色兰花项圈 + HolyArmor.png 神圣护甲",
+    "note": "价格20（8 + 12）",
+    "source_page": "白色百合花项圈"
+  },
+  {
+    "product": "石制头盔",
+    "ingredients": [
+      "坚韧头盔",
+      "硬化魔药"
+    ],
+    "line_text": "CapofResilience.png 坚韧头盔 + StoneSkinPotion.png 硬化魔药",
+    "note": "价格13(7+6)",
+    "source_page": "石制头盔"
+  },
+  {
+    "product": "石制护甲",
+    "ingredients": [
+      "皮制护甲",
+      "硬化魔药"
+    ],
+    "line_text": "LeatherArmor.png 皮制护甲 + StoneSkinPotion.png 硬化魔药",
+    "note": "价格13 (7+6)",
+    "source_page": "石制护甲"
+  },
+  {
+    "product": "巨石像",
+    "ingredients": [
+      "心之容器",
+      "石头"
+    ],
+    "line_text": "HeartContainer.png 心之容器 + Stone.png 石头 + Stone.png 石头 + Stone.png 石头 + Stone.png 石头",
+    "note": "价格16 (12+1+1+1+1)",
+    "source_page": "石头人"
+  },
+  {
+    "product": "翡翠幼龙",
+    "ingredients": [
+      "翡翠龙蛋"
+    ],
+    "line_text": "EmeraldEgg.png 翡翠龙蛋",
+    "note": "价格10",
+    "source_page": "翡翠幼龙"
+  },
+  {
+    "product": "能量护符",
+    "ingredients": [
+      "未知护符"
+    ],
+    "line_text": "UnidentifiedAmulet.png 未知护符",
+    "note": "价格6 (6)",
+    "source_page": "能量护符"
+  },
+  {
+    "product": "腐败头盔",
+    "ingredients": [
+      "坚韧头盔",
+      "腐败水晶"
+    ],
+    "line_text": "CapofResilience.png 坚韧头盔 + CorruptedCrystal.png 腐败水晶",
+    "note": "价格14 (7+7)",
+    "source_page": "腐败头盔"
+  },
+  {
+    "product": "腐败熊猫之锅",
+    "ingredients": [
+      "平底锅",
+      "腐败水晶"
+    ],
+    "line_text": "Pan.png 平底锅 + CorruptedCrystal.png 腐败水晶",
+    "note": "价格11 (4+7)",
+    "source_page": "腐败熊猫之锅"
+  },
+  {
+    "product": "自然护符",
+    "ingredients": [
+      "未知护符"
+    ],
+    "line_text": "UnidentifiedAmulet.png 未知护符",
+    "note": "价格6 (6)",
+    "source_page": "自然护符"
+  },
+  {
+    "product": "英雄盾牌",
+    "ingredients": [
+      "细绳",
+      "木盾",
+      "磨刀石"
+    ],
+    "line_text": "Twine.png 细绳 + WoodenBuckler.png 木盾 + Whetstone.png 磨刀石",
+    "note": "价格10 (2+4+4)",
+    "source_page": "英雄盾牌"
+  },
+  {
+    "product": "荷包蛋圣锅",
+    "ingredients": [
+      "平底锅",
+      "英勇魔药"
+    ],
+    "line_text": "Pan.png 平底锅 + HeroicPotion.png 英勇魔药",
+    "note": "价格10 (4+6)",
+    "source_page": "荷包蛋圣锅"
+  },
+  {
+    "product": "蓝色鼠尾草花项圈",
+    "ingredients": [
+      "橡子颈圈",
+      "魔法球"
+    ],
+    "line_text": "AcornCollar.png 橡子颈圈 + ManaOrb.png 魔法球",
+    "note": "价格16（8 + 8）",
+    "source_page": "蓝色鼠尾草花项圈"
+  },
+  {
+    "product": "蓝色鼠尾草花项圈",
+    "ingredients": [
+      "白色百合花项圈",
+      "魔法球"
+    ],
+    "line_text": "WhiteLilyCollar.png 白色百合花项圈 + ManaOrb.png 魔法球",
+    "note": "价格16（8 + 8）",
+    "source_page": "蓝色鼠尾草花项圈"
+  },
+  {
+    "product": "蓝色鼠尾草花项圈",
+    "ingredients": [
+      "红色兰花项圈",
+      "魔法球"
+    ],
+    "line_text": "RedOrchidCollar.png 红色兰花项圈 + ManaOrb.png 魔法球",
+    "note": "价格16（8 + 8）",
+    "source_page": "蓝色鼠尾草花项圈"
+  },
+  {
+    "product": "魔法魔药",
+    "ingredients": [
+      "生命魔药",
+      "蓝莓"
+    ],
+    "line_text": "HealthPotion.png 生命魔药 + Blueberries.png 蓝莓",
+    "note": "价格6 (4+2)",
+    "source_page": "蓝药"
+  },
+  {
+    "product": "吸血护甲",
+    "ingredients": [
+      "皮制护甲",
+      "血色护符"
+    ],
+    "line_text": "LeatherArmor.png 皮制护甲 + BloodAmulet.png 血色护符",
+    "note": "价格15 (7+8)",
+    "source_page": "血甲"
+  },
+  {
+    "product": "西兰花黏黏",
+    "ingredients": [
+      "西兰花",
+      "黏黏"
+    ],
+    "line_text": "Broccoli.png 西兰花 + Goobert.png 黏黏",
+    "note": "价格10 (6+4)",
+    "source_page": "西兰花黏黏"
+  },
+  {
+    "product": "超级刺猬",
+    "ingredients": [
+      "刺猬",
+      "英勇魔药"
+    ],
+    "line_text": "Hedgehog.png 刺猬 + HeroicPotion.png 英勇魔药",
+    "note": "价格12（6 + 6）",
+    "source_page": "超级刺猬"
+  },
+  {
+    "product": "超长矛",
+    "ingredients": [
+      "细绳",
+      "长矛"
+    ],
+    "line_text": "Twine.png 细绳 + Spear.png 长矛 + Spear.png 长矛",
+    "note": "价格14(2+6+6)",
+    "source_page": "超长矛"
+  },
+  {
+    "product": "辣椒黏黏",
+    "ingredients": [
+      "黏黏",
+      "红辣椒"
+    ],
+    "line_text": "Goobert.png 黏黏 + ChiliPepper.png 红辣椒",
+    "note": "价格11(6+5)",
+    "source_page": "辣椒黏黏"
+  },
+  {
+    "product": "钢之护符",
+    "ingredients": [
+      "未知护符"
+    ],
+    "line_text": "UnidentifiedAmulet.png 未知护符",
+    "note": "价格6 (6)",
+    "source_page": "钢之护符"
+  },
+  {
+    "product": "钢之黏黏",
+    "ingredients": [
+      "黏黏",
+      "勇者之剑"
+    ],
+    "line_text": "Goobert.png 黏黏 + HeroSword.png 勇者之剑",
+    "note": "价格13 (6+7)",
+    "source_page": "钢铁黏黏"
+  },
+  {
+    "product": "铲铲",
+    "ingredients": [
+      "扫把",
+      "平底锅"
+    ],
+    "line_text": "Broom.png 扫把 + Pan.png 平底锅",
+    "note": "价格8 (4+4)",
+    "source_page": "铲子"
+  },
+  {
+    "product": "锁链鞭",
+    "ingredients": [
+      "荆棘之鞭",
+      "锻造锤"
+    ],
+    "line_text": "ThornWhip.png 荆棘之鞭 + ForgingHammer.png 锻造锤",
+    "note": "价格8",
+    "source_page": "锁链鞭"
+  },
+  {
+    "product": "锁链鞭",
+    "ingredients": [
+      "荆棘之鞭",
+      "工具袋"
+    ],
+    "line_text": "ThornWhip.png 荆棘之鞭 + UtilityPouch.png 工具袋",
+    "note": "价格8",
+    "source_page": "锁链鞭"
+  },
+  {
+    "product": "锻造巨剑",
+    "ingredients": [
+      "笨重巨剑",
+      "锻造锤"
+    ],
+    "line_text": "Greatsword.png 笨重巨剑 + ForgingHammer.png 锻造锤",
+    "note": "价格14",
+    "source_page": "锻造巨剑"
+  },
+  {
+    "product": "锻造巨剑",
+    "ingredients": [
+      "笨重巨剑",
+      "工具袋"
+    ],
+    "line_text": "Greatsword.png 笨重巨剑 + UtilityPouch.png 工具袋",
+    "note": "价格14",
+    "source_page": "锻造巨剑"
+  },
+  {
+    "product": "雪杖",
+    "ingredients": [
+      "扫把",
+      "雪球"
+    ],
+    "line_text": "Broom.png 扫把 + Snowball.png 雪球",
+    "note": "价格8 (4+4)",
+    "source_page": "雪杖"
+  },
+  {
+    "product": "霜冻花",
+    "ingredients": [
+      "魔法卷轴：重生",
+      "魔法卷轴：冰墙"
+    ],
+    "line_text": "NatureScroll.png 魔法卷轴：重生 + IceScroll.png 魔法卷轴：冰墙",
+    "note": "价格10 (5+5)",
+    "source_page": "霜冻花"
+  },
+  {
+    "product": "霜冻魔镜",
+    "ingredients": [
+      "魔法卷轴：冰墙",
+      "魔法卷轴：净化祝福"
+    ],
+    "line_text": "IceScroll.png 魔法卷轴：冰墙 + LightScroll.png 魔法卷轴：净化祝福",
+    "note": "价格10 (5+5)",
+    "source_page": "霜冻魔镜"
+  },
+  {
+    "product": "颠茄剧毒弓",
+    "ingredients": [
+      "弓箭",
+      "瘟疫烧瓶"
+    ],
+    "line_text": "BowandArrow.png 弓箭 + PestilenceFlask.png 瘟疫烧瓶",
+    "note": "价格14 (7+7)",
+    "source_page": "颠茄剧毒弓"
+  },
+  {
+    "product": "颠茄剧毒短弓",
+    "ingredients": [
+      "短弓",
+      "瘟疫烧瓶"
+    ],
+    "line_text": "Shortbow.png 短弓 + PestilenceFlask.png 瘟疫烧瓶",
+    "note": "价格11 (4+7)",
+    "source_page": "颠茄剧毒短弓"
+  },
+  {
+    "product": "飞鞋",
+    "ingredients": [
+      "皮质靴",
+      "神圣魔药"
+    ],
+    "line_text": "LeatherBoots.png 皮质靴 + DivinePotion.png 神圣魔药",
+    "note": "价格13 (6+7)",
+    "source_page": "飞鞋"
+  },
+  {
+    "product": "食物护符",
+    "ingredients": [
+      "未知护符"
+    ],
+    "line_text": "UnidentifiedAmulet.png 未知护符",
+    "note": "价格6 (6)",
+    "source_page": "食物护符"
+  },
+  {
+    "product": "法杖",
+    "ingredients": [
+      "扫把",
+      "魔法球"
+    ],
+    "line_text": "Broom.png 扫把 + ManaOrb.png 魔法球",
+    "note": "价格10(4+6)",
+    "source_page": "魔杖"
+  },
+  {
+    "product": "魔法杯糕黏黏",
+    "ingredients": [
+      "黏黏",
+      "魔法杯糕"
+    ],
+    "line_text": "Goobert.png 黏黏 + Cupcake.png 魔法杯糕",
+    "note": "价格12 (6+6)",
+    "source_page": "魔法杯糕黏黏"
+  },
+  {
+    "product": "魔法火把",
+    "ingredients": [
+      "火把",
+      "魔法魔药"
+    ],
+    "line_text": "Torch.png 火把 + ManaPotion.png 魔法魔药",
+    "note": "价格11 (5+6)",
+    "source_page": "魔法火把"
+  },
+  {
+    "product": "麻绳",
+    "ingredients": [
+      "细绳"
+    ],
+    "line_text": "Twine.png 细绳 + Twine.png 细绳",
+    "note": "价格4 (2+2)",
+    "source_page": "麻绳"
+  },
+  {
+    "product": "黏黏龙骑士",
+    "ingredients": [
+      "细绳",
+      "黏黏",
+      "红宝石幼龙"
+    ],
+    "line_text": "Twine.png 细绳 + Goobert.png 黏黏 + RubyWhelp.png 红宝石幼龙",
+    "note": "价格18 (2+6+10)",
+    "source_page": "黏黏龙骑士"
+  },
+  {
+    "product": "黏黏",
+    "ingredients": [
+      "黏宝宝"
+    ],
+    "line_text": "Goobling.png 黏宝宝 + Goobling.png 黏宝宝",
+    "note": "价格4(2+2)",
+    "source_page": "黏黏"
+  },
+  {
+    "product": "黑暗剑",
+    "ingredients": [
+      "光剑",
+      "腐败水晶"
+    ],
+    "line_text": "Lightsaber.png 光剑 + CorruptedCrystal.png 腐败水晶",
+    "note": "价格17 (10+7)",
+    "source_page": "黑剑"
+  },
+  {
+    "product": "黑晶龙",
+    "ingredients": [
+      "红宝石幼龙",
+      "龙铭珠"
+    ],
+    "line_text": "RubyWhelp.png 红宝石幼龙 + DraconicOrb.png 龙铭珠",
+    "note": "价格18 (10+8)",
+    "source_page": "黑晶龙"
+  },
+  {
+    "product": "黑暗心之容器",
+    "ingredients": [
+      "心之容器",
+      "腐败水晶"
+    ],
+    "line_text": "HeartContainer.png 心之容器 + CorruptedCrystal.png 腐败水晶",
+    "note": "价格19 (12+7)",
+    "source_page": "黑暗心之容器"
+  },
+  {
+    "product": "腐败护甲",
+    "ingredients": [
+      "神圣护甲",
+      "腐败水晶"
+    ],
+    "line_text": "HolyArmor.png 神圣护甲 + CorruptedCrystal.png 腐败水晶",
+    "note": "价格19 (12+7)",
+    "source_page": "黑甲"
+  },
+  {
+    "product": "鼠大厨",
+    "ingredients": [
+      "鼠鼠",
+      "治疗草药"
+    ],
+    "line_text": "Rat.png 鼠鼠 + HealingHerbs.png 治疗草药",
+    "note": "价格8 (4+4)",
+    "source_page": "鼠大厨"
+  },
+  {
+    "product": "龙爪",
+    "ingredients": [
+      "迅捷手套",
+      "锻造锤"
+    ],
+    "line_text": "GlovesofHaste.png 迅捷手套 + ForgingHammer.png 锻造锤",
+    "note": "价格4",
+    "source_page": "龙爪"
+  },
+  {
+    "product": "龙爪",
+    "ingredients": [
+      "迅捷手套",
+      "工具袋"
+    ],
+    "line_text": "GlovesofHaste.png 迅捷手套 + UtilityPouch.png 工具袋",
+    "note": "价格4",
+    "source_page": "龙爪"
+  },
+  {
+    "product": "龙鳞护甲",
+    "ingredients": [
+      "皮制护甲",
+      "锻造锤"
+    ],
+    "line_text": "LeatherArmor.png 皮制护甲 + ForgingHammer.png 锻造锤",
+    "note": "价格7",
+    "source_page": "龙鳞护甲"
+  },
+  {
+    "product": "龙鳞护甲",
+    "ingredients": [
+      "皮制护甲",
+      "工具袋"
+    ],
+    "line_text": "LeatherArmor.png 皮制护甲 + UtilityPouch.png 工具袋",
+    "note": "价格7",
+    "source_page": "龙鳞护甲"
+  },
+  {
+    "product": "龙鳞靴",
+    "ingredients": [
+      "皮质靴",
+      "锻造锤"
+    ],
+    "line_text": "LeatherBoots.png 皮质靴 + ForgingHammer.png 锻造锤",
+    "note": "价格6",
+    "source_page": "龙鳞靴"
+  },
+  {
+    "product": "龙鳞靴",
+    "ingredients": [
+      "皮质靴",
+      "工具袋"
+    ],
+    "line_text": "LeatherBoots.png 皮质靴 + UtilityPouch.png 工具袋",
+    "note": "价格6",
+    "source_page": "龙鳞靴"
+  }
+]

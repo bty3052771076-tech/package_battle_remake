@@ -1,0 +1,13 @@
+section,rule_text,source_file
+shop_refresh,在回合开始前，玩家可以用金币在商店里购买物品，商店里有五种物品,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_refresh,进入商店后前四次刷新花费 1 ，之后刷新需要 2,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_refresh,在你购买一个物品后，下次刷新必定不会出现,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_refresh,在你略过一个物品后，2次刷新（前3回合）/3次刷新（4回合及之后）内不会出现,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_refresh,每个回合重置记录,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_treasure,进入商店时宝藏物品可能会出现，但刷新后不会出现,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_treasure,徽章在前三回合也会以20%的几率出现，在第四轮回归正常的7%,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_treasure,其他宝藏从第四轮才开始出现在商店中，有7%的基本几率出现,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_discount,商店每件物品都有 10% 的几率以 50% 的折扣（四舍五入）出售，这也是每件物品的出售价值,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_discount,部分物品会提高商店打折几率,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_discount,有每16件商品必定会出现1个打折物品的保底,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+shop_trade,交易是一种特殊机制，商店老板有几率提出交易将你的一件物品交换为另一件物品,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md

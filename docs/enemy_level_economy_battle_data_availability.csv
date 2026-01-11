@@ -1,0 +1,5 @@
+category,status,likely_sources,notes
+enemy,wiki rules only,review_package_battle_wiki/pages/%E5%95%86%E5%BA%97.md,Matchmaking/opponent selection rules from wiki; enemy pools still unknown in PCK.
+level_round,partial (pck + wiki),extracted_pck/Interface/Lobbies/RoundDuration.tres; review_package_battle_wiki/pages/%E5%95%86%E5%BA%97.md,Round duration curve from PCK; round economy and win rules from wiki.
+economy,partial (pck + wiki),extracted_pck/CharacterClasses/*/*.tres; review_package_battle_wiki/pages/%E5%95%86%E5%BA%97.md; review_package_battle_wiki/pages/%E4%BA%A4%E6%98%93.md,Starting gold from PCK; shop rules and trade bonuses from wiki.
+battle,partial (pck + wiki),extracted_pck/Interface/Combat/BlockShieldScale.tres; review_package_battle_wiki/pages/%E5%95%86%E5%BA%97.md; review_package_battle_wiki/pages/%E4%B8%BB%E5%AE%A2%E5%9C%BA.md; review_package_battle_wiki/pages/%E6%88%98%E6%96%97%E6%97%A5%E5%BF%97.md,Battle effects and home/away ordering from wiki; combat logic still in compiled scripts.

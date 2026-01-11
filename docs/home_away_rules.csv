@@ -1,0 +1,5 @@
+section,rule_text,source_file
+battle_start,玩家的战斗开始时效果首先生效，不会受到敌方腐败头盔的无效化影响；敌方则在之后，会受到玩家的腐败头盔影响。,D:\AI\codex\review_package_battle_wiki\content\pages\%E4%B8%BB%E5%AE%A2%E5%9C%BA.md
+regen_poison,敌方会首先结算恢复（增益效果）和中毒，接着玩家之后结算。如果一方结算后死亡则回合结束。,D:\AI\codex\review_package_battle_wiki\content\pages\%E4%B8%BB%E5%AE%A2%E5%9C%BA.md
+fatigue,玩家会首先结算对敌方的疲惫伤害，接着敌方之后结算。如果一方结算后死亡则回合结束。,D:\AI\codex\review_package_battle_wiki\content\pages\%E4%B8%BB%E5%AE%A2%E5%9C%BA.md
+other,玩家的物品冷却速度会微弱地快于敌方，物品触发几率也有微弱的加成。,D:\AI\codex\review_package_battle_wiki\content\pages\%E4%B8%BB%E5%AE%A2%E5%9C%BA.md

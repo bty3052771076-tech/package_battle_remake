@@ -1,0 +1,8 @@
+﻿effect,description,source
+充能,每层增加1点武器伤害。,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+狂热,每层使所有物品触发快2%。,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+幸运,每点增加5%命中率。,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+魔法,魔法 物品的消耗物。,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+恢复,每2秒，每层恢复1点生命值。,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+尖刺,当被敌人用近战武器击中时，每层造成1点伤害。（最高造成100%伤害的量）,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md
+吸血,当使用近战武器击中敌人时，每层恢复1点生命值。（最高恢复100%伤害的量）,D:\AI\codex\remake_backpack_battles\docs\内容数据表.md

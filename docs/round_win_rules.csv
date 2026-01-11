@@ -1,0 +1,7 @@
+rule_text,source_file
+玩家需要尽可能的生存更多回合并拿下更多的胜利（奖杯）,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+玩家初始具有满的5次重试数（红心）,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+在一个回合失败后，失去1点重试数,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+失去所有重试数后游戏结束,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+在第7回合结束第8回合开始时，玩家回复失去的1重试数,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md
+当玩家获得10次回合胜利后，玩家可以选择“到此为止”，或者继续生存至最终18回合并回复失去的1重试数,D:\AI\codex\review_package_battle_wiki\content\pages\%E5%95%86%E5%BA%97.md

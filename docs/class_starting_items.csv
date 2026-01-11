@@ -1,0 +1,62 @@
+class_id,loadout_group,item_index,item_name,face_direction,top_left_x,top_left_y,source_file
+Adventurer,startingItems,1,Bag of Giving,0,2,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems,2,Leather Bag,0,5,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems,3,Leather Bag,0,0,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems,4,Broccoli,0,4,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems,5,Garlic,0,5,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems2,1,Sewing Case,0,2,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems2,2,Leather Bag,0,1,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems2,3,Leather Bag,0,5,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems2,4,Wooden Sword,0,2,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems2,5,Stone,0,5,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems2,6,Stone,0,6,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Adventurer,startingItems3,1,Random Loadout Bag,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Berserker,startingItems,1,Berserker Bag,0,2,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems,2,Leather Bag,0,1,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems,3,Leather Bag,0,3,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems,4,Forging Hammer,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems2,1,Toolbox,0,1,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems2,2,Leather Bag,0,4,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems2,3,Banana,1,2,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems2,4,Lump of Coal,0,1,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Berserker,startingItems3,1,Random Loadout Bag,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Mage,startingItems,1,Scholar Bag,0,1,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems,2,Leather Bag,0,4,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems,3,Leather Bag,0,2,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems,4,Book of Basics,0,3,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems,5,Blueberries,0,2,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems2,1,Puzzlebox,0,2,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems2,2,Leather Bag,0,4,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems2,3,Wand,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems2,4,Broom,0,4,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Mage,startingItems3,1,Random Loadout Bag,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Pyromancer,startingItems,1,Fire Pit,0,2,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems,2,Leather Bag,0,5,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems,3,Wooden Sword,0,4,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems,4,Flame,0,3,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems,5,Flame,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems2,1,Portable Altar,0,2,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems2,2,Leather Bag,0,1,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems2,3,Leather Bag,0,3,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems2,4,Dagger,0,1,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems2,5,Shiny Shell,0,2,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Pyromancer,startingItems3,1,Random Loadout Bag,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Ranger,startingItems,1,Ranger Bag,0,3,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems,2,Leather Bag,0,5,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems,3,Leather Bag,0,1,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems,4,Lucky Clover,0,4,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems,5,Wooden Sword,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems2,1,Vineweave Basket,0,2,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems2,2,Leather Bag,0,5,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems2,3,Healing Herbs,0,2,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems2,4,Stone,0,3,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Ranger,startingItems3,1,Random Loadout Bag,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Reaper,startingItems,1,Storage Coffin,0,3,2,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems,2,Leather Bag,0,5,4,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems,3,Fly Agaric,0,4,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems2,1,Relic Case,0,2,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems2,2,Leather Bag,0,3,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems2,3,Leather Bag,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems2,4,Wooden Sword,0,2,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems2,5,Garlic,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
+Reaper,startingItems3,1,Random Loadout Bag,0,3,3,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres

@@ -1,0 +1,7 @@
+class_id,health,stamina,gold,color_r,color_g,color_b,color_a,source_file
+Adventurer,25,5,13,1,0.623529,0.968627,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Adventurer\Adventurer.tres
+Berserker,25,5,13,0.498039,0.623529,1,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Berserker\Berserker.tres
+Mage,25,5,13,0.282353,0.847059,0.956863,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Mage\Mage.tres
+Pyromancer,25,5,13,1,0.392624,0.181641,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Pyromancer\Pyromancer.tres
+Ranger,25,5,13,0.658824,0.835294,0.443137,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Ranger\Ranger.tres
+Reaper,25,5,13,0.811765,0.470588,0.992157,1,D:\AI\codex\remake_backpack_battles\extracted_pck\CharacterClasses\Reaper\Reaper.tres
